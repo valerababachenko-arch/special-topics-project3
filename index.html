@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<title>Special Topics: 3D Design & Physical Computing Winter 2025</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+<style>
+body,h1,h2,h3,h4,h5 {
+  font-family: "Poppins", sans-serif
+  }
+body {
+  font-size:16px;
+  }
+h1 { 
+  font-size:30px;
+  }
+h2 {
+  font-size:25px;
+  }
+  h3 {
+  font-size:18px;
+  }
+img {
+  width: 100%;
+  height: 100%;
+}
+.grid {
+  display: inline-grid;
+  grid-template-columns: auto auto auto;
+}
+.w3-half img{
+  margin-bottom:-6px;
+  margin-top:16px;
+  opacity:0.8;
+  cursor:pointer
+  } */
+.w3-half img:hover{
+  opacity:1
+  }
+
+.container {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    padding-top: 56.25%;
+    /* 16:9 Aspect Ratio (divide 9 by 16 = 0.5625) */
+}
+.responsive-iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+}
+</style>
+<body>
+
+<!-- Sidebar/menu -->
+<nav class="w3-sidebar w3-light-grey w3-collapse w3-top w3-large w3-padding" style="z-index:3;width:200px;font-weight:bold;" id="mySidebar"><br>
+  <a href="javascript:void(0)" onclick="w3_close()" class="w3-button w3-display-topleft" style="display:none;font-size:22px"></a>
+  <div class="w3-container">
+    <h3 class="w3-padding-64"><b>IXD<br>DESN 34665<br> Winter 2025</b></h3>
+  </div>
+  <div class="w3-bar-block">
+    <a href="#Home" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Home</a> 
+    <a href="#Intro" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Introduction</a>
+    <a href="#Module1" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Module 1 Research</a> 
+    <a href="#ProjectConcept" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Project 1 Concept</a>
+    <a href="#Module2" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Module 2 Research</a> 
+    <a href="#ProjectPrototype" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Project 2 Prototype and Research</a> 
+    <a href="#Module3" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Module 3 research</a>  
+    <a href="#ProjectProduct" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Project 3 Product</a> 
+    <a href="#ResearchSummation" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Research Summation</a> 
+    <a href="#Reflection" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Reflection</a> 
+  </div>
+</nav>
+
+<!-- Top menu on small screens
+<header class="w3-container w3-top w3-xlarge w3-padding">
+  <a href="javascript:void(0)" class="w3-button w3-red w3-margin-right" onclick="w3_open()">☰</a>
+  <span>Menu</span>
+</header> -->
+
+<!-- 
+  if you want to link your image to a video use one of the following alt links as an example:
+
+  alt="test1Lorem ipsum dolor sit amet, consectetur adipiscing elit test1Lorem ipsum dolor sit amet, consectetur adipiscing elit <a href='https://www.youtube.com/embed/tgbNymZ7vqY' target='_blank'><p>Project Video Link</p></a>"> 
+  alt="test2Lorem ipsum dolor sit amet, consectetur adipiscing elit <div class='container'><iframe class='responsive-iframe' src='https://www.youtube.com/embed/tgbNymZ7vqY'></iframe></div>">
+
+-->
+
+<!-- Overlay effect when opening sidebar on small screens -->
+<div class="w3-overlay" onclick="w3_close()" style="cursor:pointer" title="close side menu" id="myOverlay"></div>
+
+<!-- !PAGE CONTENT! -->
+<div class="w3-main" style="margin-left:220px;margin-right:20px">
+
+  <!-- Header -->
+  <div class="w3-container" style="margin-top:80px" id="default">
+    <h1 class="w3-jumbo" id="Home"><b>Special Topics Case Study</b></h1>
+    <h1 class="w3-xxxlarge w3-text-blue"><b>Research & Activity Documentation</b></h1>
+      <h1 class="w3-xxxlarge w3-text-blue"><b>Valerii Babacheko</b></h1>
+    <hr style="width:50px;border:5px solid grey" class="w3-round">
+  </div>
+  <!-- Intro -->
+  <div id="Intro" class="w3-container" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-red"><b>Introduction</b></h1>
+    <hr style="width:50px;border:5px solid red" class="w3-round">
+    <h3>This module explores how motion design and spatial UI can be used to communicate a digital product through a promotional video. Focusing on the KickOff application, the research involved analyzing product videos, developing a storyboard, and testing UI animation workflows. The goal was to establish a clear narrative and technical foundation for the final prototype.
+    </h3>
+  </div>
+ <!-- Project 1-->
+  <div id="Module1" class="w3-container" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-red"><b>Module 1: Concept</b></h1>
+    <hr style="width:50px;border:5px solid red" class="w3-round">
+    <h2>Research</h2>
+    <h3>In Module 1, I initially explored an interactive 3D storytelling concept using Spline, focusing on web-based spatial experiences. However, due to technical complexity and project scope, I pivoted toward a motion design approach using After Effects. This shift allowed me to create a more polished and professionally oriented product promo video while still combining UI, motion, and storytelling.
+    </h3>
+  </div>
+  
+  <!-- Module 1 Photo grid (modal) -->
+  <div id="M1A1" >
+    <h2>Action Research Phase 1</h2>
+    <div class="grid">
+      <img src="images/M1A1/AR.jpeg" style="width:100%" onclick="onClick(this)" alt="This approach offers several strengths, including a strong focus on spatial interaction and user movement, allowing users to engage physically with digital content. It effectively blends digital elements with the real world, creating experiences that feel integrated rather than isolated on a screen. Its high industry relevance and future growth potential make it particularly valuable in emerging fields, while also encouraging context-aware interaction design that adapts to the surrounding environment. However, it also presents challenges. It requires specific device support and thorough testing in real-world environments, where environmental conditions can directly affect experience quality. Compared to web-based 3D experiences, it involves a more technical setup and can be harder to document and present consistently across different contexts."> 
+      <img src="images/M1A1/VR.jpeg" style="width:100%" onclick="onClick(this)" alt="This approach offers deep immersion and a strong sense of presence, allowing users to feel fully embedded within the experience. It enables embodied interaction and spatial navigation, making movement and physical positioning central to engagement. It is particularly powerful for simulations and experiential storytelling, where realism and emotional impact are essential. However, it also comes with limitations. It requires specialized hardware such as headsets and controllers, which can restrict accessibility and testing opportunities. The technical and production complexity is significantly higher compared to traditional digital formats, and it is less practical for portfolio viewing and easy sharing across standard platforms.">
+      <img src="images/M1A1/3D interaction experience.jpeg" style="width:100%" onclick="onClick(this)" This approach emphasizes spatial interaction and user movement, allowing digital elements to blend seamlessly with the real world. It holds strong industry relevance and significant potential for future growth, particularly as immersive technologies continue to evolve. By encouraging context-aware interaction design, it pushes designers to consider environment, positioning, and real-time responsiveness as part of the user experience. However, it also presents challenges. It requires compatible devices and extensive testing in real-world environments, where external conditions can directly impact experience quality. Compared to web-based 3D experiences, it demands a more technical setup and can be more difficult to document and present consistently across different settings.">
+    </div>
+  </div>
+  
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+
+  <div id="M1A2" class="w3-row-padding">
+    <h2>Action Research Phase 2</h2>
+    <div class="grid">
+      <img src="images/M1A2/Game.jpeg" style="width:100%" onclick="onClick(this)" alt="The key interaction characteristics of this experience include the absence of visible buttons or navigation bars, relying instead on clear visual affordances that subtly signal how users can interact. Feedback is delivered through motion, sound, or color changes, reinforcing user actions without disrupting immersion. Interaction is not explicitly instructed but learned naturally through exploration. This approach keeps the focus on the experience rather than the controls, reduces cognitive overload by eliminating unnecessary interface elements, and creates a more immersive and intuitive environment for the user.">
+      <img src="images/M1A2/Interaction website.jpeg" style="width:100%" onclick="onClick(this)" alt="The key interaction characteristics of this experience rely on object-based navigation instead of traditional menus, using camera movement rather than page scrolling to guide users through the environment. Hover, click, and drag function as discovery tools, allowing users to actively explore the space, while content is revealed through interaction instead of static text blocks. This approach encourages exploration rather than passive consumption, allowing storytelling to unfold through movement and spatial relationships. By doing so, it seamlessly blends UX, interaction design, and motion design into a cohesive and immersive experience.">
+      <img src="images/M1A2/Storytelling.jpeg" style="width:100%" onclick="onClick(this)" alt="The key interaction characteristics of this experience center on motion as a primary communication tool, where movement conveys emotion and establishes pacing. Transitions are used to signal narrative shifts, guiding users seamlessly from one moment to the next, while animation replaces lengthy text explanations by visually expressing ideas and context. Cause-and-effect relationships are demonstrated through movement, allowing users to understand interactions intuitively. This approach transforms motion into both feedback and storytelling, creates strong emotional engagement, and reduces reliance on text by communicating meaning through dynamic visual experience.">
+    </div>
+  </div>
+ <!-- Project 1 Concept -->
+  <div id="ProjectConcept" class="w3-container" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-red"><b>Project 1: Concept</b></h1>
+    <hr style="width:50px;border:5px solid red" class="w3-round">
+    <h3>Motion-driven 3D interactive storytelling website
+    </h3>
+    <img src="images/final1/Project Concept.png" style="width:100%" onclick="onClick(this)" alt="This project is a motion-driven 3D interactive website inspired by the myth of Pandoras Box. The experience reimagines the story through scroll-based navigation, spatial depth, and controlled camera movement.
+
+As users progress, key moments of the narrative — the box, its opening, the release of chaos, and the presence of hope — unfold through 3D environments, character presence, and atmospheric motion rather than heavy text.
+
+The project explores how classical storytelling can be translated into a modern digital format using motion, interaction, and spatial design as primary narrative tools.">
+  </div>
+
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+ <!-- Project 2-->
+  <div id="Module2" class="w3-container" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-red"><b>Module 2: Prototype</b></h1>
+    <hr style="width:50px;border:5px solid red" class="w3-round">
+    <h2>Research</h2>
+    <h3>Prototyping: test, reflect, repeat.
+    </h3>
+  </div>
+  
+  <!-- Module 2 Photo grid (modal) -->
+  <div id="M2A1" >
+    <h2>Action Research Phase 1</h2>
+    <div class="grid">
+      <img src="images/M2A1/Act 1.png" style="width:100%" onclick="onClick(this)" alt="At this stage of the project, I prepared the key user interface screens of the KickOff application in Figma that will be used for the animation. These screens include the loading screen, home screen, match details view, leaderboard, and user profile.
+The goal of this step was to establish a consistent visual system and define which parts of the app would be featured in the promotional video. By selecting and organizing these core screens in advance, I was able to focus on the most important features of the application, such as match organization, player participation, and performance tracking (goals and assists)."> 
+      <img src="images/M2A1/Act 2.png" style="width:100%" onclick="onClick(this)" alt="In this step, I exported the prepared UI screens from Figma as SVG files and imported them into Adobe Illustrator to refine their structure for animation. The purpose of this process was to ensure that all interface elements were properly separated into individual layers, which is essential for working efficiently in After Effects.
+
+Once imported into Illustrator, I reviewed and reorganized the layer hierarchy, adjusting paths, groups, and clipping masks to make each UI component easier to animate independently. This included isolating key elements such as icons, text, buttons, and background shapes.">
+      <img src="images/M2A1/Act 3.png" style="width:100%" onclick="onClick(this)" alt="During the asset preparation process, I discovered and used the Overlord plugin, which allows direct transfer of vector elements from Adobe Illustrator into After Effects. This significantly improved my workflow efficiency compared to the traditional method.
+
+Previously, I had to export files manually and then convert each vector layer into shapes inside After Effects, which was time-consuming and disrupted the workflow. With Overlord, I was able to push selected vector elements directly into After Effects as editable shape layers, preserving their structure and allowing immediate access for animation.">
+    </div>
+  </div>
+  
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+
+  <div id="M2A2" class="w3-row-padding">
+    <h2>Action Research Phase 2</h2>
+    <div class="grid">
+      <img src="images/M2A2/AfterAffects1.png" style="width:100%" onclick="onClick(this)" alt="First tests in After Effects focused on importing prepared UI assets and placing them into a basic composition. This step was used to understand how the exported interface elements behave inside the software and to begin experimenting with layout, scaling, and positioning before introducing more complex animation.">
+      <img src="images/M2A2/AfterAffects2.png" style="width:100%" onclick="onClick(this)" alt="Introduction of a 3D iPhone model into the scene to simulate a realistic product environment. This step involved testing how a 3D object interacts within the composition, including camera perspective, lighting, and positioning, to establish a more professional and product-focused visual style.">
+      <img src="images/M2A2/AfterAffects3.png" style="width:100%" onclick="onClick(this)" alt="A UI screen was mapped onto the iPhone model using masking techniques to simulate the app interface on the device. This experiment helped explore how the app visuals can be integrated into a 3D context and prepared the foundation for future animation, where the interface will appear as part of a realistic device interaction.">
+    </div>
+  </div>
+
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+
+  <!-- Project 2 Prototype -->
+  <div id="ProjectPrototype" class="w3-container" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-red"><b>Project 2: Prototype</b></h1>
+    <hr style="width:50px;border:5px solid red" class="w3-round">
+    <p>Development and Technical Testing
+    </p>
+    <img src="images/final2/final prototype.gif" style="width:100%" onclick="onClick(this)" alt="test2Lorem ipsum dolor sit amet, consectetur adipiscing elit">
+  </div>
+
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+ <!-- Project 3-->
+  <div id="Module3" class="w3-container" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-red"><b>Module 3: Product</b></h1>
+    <hr style="width:50px;border:5px solid red" class="w3-round">
+    <h2>Research</h2>
+    <h3>Refine, Refl3ct, Revise
+    </h3>
+  </div>
+  
+  <!-- Module 3 Photo grid (modal) -->
+  <div id="M3A1" >
+    <h2>Action Research Phase 1</h2>
+    <div class="grid">
+      <img src="images/M3A1/1 2d.jpg" style="width:100%" onclick="onClick(this)" alt="At this stage, I focused on developing the opening hook of the promo video using text animation. The goal was to immediately capture the viewer’s attention and introduce a relatable problem.
+The hook question, “Can’t find a place to play soccer this weekend?”, was animated with a smooth fade-in and subtle motion to create a calm but engaging entry into the video. This approach helps establish the context while setting the tone for the rest of the narrative."> 
+      <img src="images/M3A1/2 2d.jpg" style="width:100%" onclick="onClick(this)" alt="At this stage, I focused on developing the problem section of the promo video to highlight a common frustration when organizing football matches. The goal was to present a relatable situation that clearly demonstrates the challenges users face when trying to coordinate games.">
+      <img src="images/M3A1/3 2d.jpg" style="width:100%" onclick="onClick(this)" alt="The problem is introduced through a simple message exchange between friends, where one player asks if others are available to play, and the response is that they are busy. This interaction reflects the reality of relying on group chats, where availability is inconsistent and organizing a match becomes difficult. This approach helps build frustration and sets up a clear transition into the solution.">
+    </div>
+  </div>
+  
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+
+  <div id="M3A2" class="w3-row-padding">
+    <h2>Action Research Phase 2</h2>
+    <div class="grid">
+      <img src="images/M3A2/1 3d.jpg" style="width:100%" onclick="onClick(this)" alt="At this stage, I developed the transition from the problem to the solution. After presenting the frustration of organizing matches, the video shifts tone with the message “We’ve got YOU,” creating a direct and reassuring connection with the viewer.
+This moment is followed by the reveal of the KickOff app, where the logo and device appear in a clean, cinematic way. The transition is designed to feel smooth and confident, marking a clear shift from problem to solution while introducing the product as the answer.">
+      <img src="images/M3A2/2 3d.jpg" style="width:100%" onclick="onClick(this)" alt="At this stage, I began developing additional feature scenes for the promo video, focusing on the core functionalities of the KickOff app. These included the Matches section, personal statistics dashboard, and the leaderboard system, which highlight the competitive and data-driven aspects of the experience.">
+      <img src="images/M3A2/3 3d.jpg" style="width:100%" onclick="onClick(this)" alt="Due to time constraints, these features were not fully completed in the final animation. However, the initial work helped define how these sections would be presented, including how player performance (goals and assists) and rankings could be visualized through motion and UI transitions.
+This phase provided a foundation for expanding the project further, demonstrating how the app goes beyond match organization by offering a more engaging and trackable football experience.">
+    </div>
+  </div>
+
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+
+  <!-- Project 3 Product -->
+  <div id="ProjectPrototype" class="w3-container" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-red"><b>Project Product</b></h1>
+    <hr style="width:50px;border:5px solid red" class="w3-round">
+    <p>The final product is a promotional video for the KickOff mobile app, showcasing features such as match organization, flexible formats, and player statistics through animated UI in a 3D environment. The project combines UI design and motion to create a clear and engaging product presentation.
+    </p>
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+  <iframe
+    src="https://www.youtube.com/embed/cppmRkyJwag"
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+  </iframe>
+</div>
+  </div>
+
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+
+  <!-- Research Summation -->
+  <div id="ResearchSummation" class="w3-container" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-red"><b>Research Summation</b></h1>
+    <hr style="width:50px;border:5px solid red" class="w3-round">
+    <p>The research conducted throughout this module played a key role in shaping the final direction of the project. Initially, the focus was on interactive 3D storytelling using Spline; however, through exploring tools, workflows, and technical constraints, it became clear that a motion design–focused approach would be more suitable. Research into existing product promo videos helped establish a clear narrative structure based on problem–solution–feature progression, which guided the development of the storyboard and animation.
+
+Technical experimentation with tools such as Figma, Illustrator, and After Effects also influenced the project, particularly in understanding how UI elements can be prepared and translated into motion. At the same time, hardware limitations highlighted the importance of balancing visual ambition with practical feasibility, leading to a more simplified and focused design approach.
+
+Overall, this research phase helped refine both the conceptual and technical aspects of the project, resulting in a more structured, realistic, and professionally oriented outcome. It reinforced the importance of iteration, adaptability, and aligning design decisions with available resources and project goals.
+    </p>
+  </div>
+
+  <!-- Final Reflection -->
+  <div id="Reflection" class="w3-container" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-red"><b>Reflection</b></h1>
+    <hr style="width:50px;border:5px solid red" class="w3-round">
+    <p>This project helped me better understand how motion design, UI design, and storytelling can be combined to communicate a product effectively. One of the most important lessons was the value of planning, particularly through storyboard development, which made it much easier to structure the animation and define a clear narrative from problem to solution. I also learned how to adapt my approach based on technical limitations, as working with 3D tools highlighted the importance of balancing visual ambition with performance constraints. Through experimenting with After Effects, I gained practical experience in building spatial UI animations and using motion to guide attention and emphasize key features. Overall, this project strengthened my ability to think more professionally about design, focusing not only on visual quality but also on clarity, structure, and user understanding.
+    </p>
+  </div>
+  
+   <!-- Modal for full size images on click-->
+   <div id="modal01" class="w3-modal w3-grey" style="padding-top:0" onclick="this.style.display='none'">
+    <span class="w3-button w3-black w3-xxlarge w3-display-topright">×</span>
+    <div class="w3-modal-content w3-center w3-transparent" style ="padding:20px">
+      <img id="img01" class="w3-image">
+      <h2 id="caption"></h2>
+
+      <!-- <div id="urLink"></div> -->
+      <!-- <a id="urLink" class="container"><iframe class="responsive-iframe"></iframe></a> -->
+    <!-- </div> -->
+  </div>
+<!-- End page content -->
+</div>
+
+<!-- W3.CSS Container -->
+<div class="w3-light-grey w3-container w3-padding-32" style="margin-top:75px;padding-right:58px"><p class="w3-right">Powered by <a href="https://www.w3schools.com/w3css/default.asp" title="W3.CSS" target="_blank" class="w3-hover-opacity">w3.css</a></p></div>
+
+<script>
+
+// Modal Image Gallery
+function onClick(element) {
+  document.getElementById("img01").src = element.src;
+
+  document.getElementById("modal01").style.display = "block";
+  var captionText = document.getElementById("caption");
+  captionText.innerHTML = element.alt;
+
+  // var captionUrl = document.getElementById("urLink");
+  // captionUrl.innerHTML = element.url;
+
+  //document.getElementById("urLink").src = element.url;
+}
+</script>
+
+</body>
+</html>
